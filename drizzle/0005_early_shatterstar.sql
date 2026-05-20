@@ -1,0 +1,1 @@
+ALTER TABLE `pets` ADD `tassoNumber` varchar(50);

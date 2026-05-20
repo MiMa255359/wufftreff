@@ -1,0 +1,11 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "wufftreff",
+      "runtimeExecutable": "npx",
+      "runtimeArgs": ["serve", "dist/public", "-p", "4173", "--no-clipboard"],
+      "port": 4173
+    }
+  ]
+}
